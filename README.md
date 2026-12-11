@@ -8,7 +8,7 @@ Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://
 Vue 3 ve Vite ile geliştirilmiş, verileri `localStorage` üzerinde saklayan görev ve not takip uygulaması.
 
 ## Canlı Demo
-https://stalwart-bubrina-d3d2aa.netlify.app
+https://stalwart-bublanina-d3d3aa.netlify.app/
 
 ## Özellikler
 - Görev ekleme, düzenleme, tamamlama ve silme
